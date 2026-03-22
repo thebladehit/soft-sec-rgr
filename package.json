@@ -4,6 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "build": "tsc",
+    "double-star": "npm run build && node dist/double-star/node-cli.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
